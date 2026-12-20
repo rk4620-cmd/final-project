@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryan Kang | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- AI assistance: ChatGPT helped draft this page's HTML,
+       introductory text, and SVG illustration. -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="site-name">Ryan Kang</p>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container" tabindex="-1">
+    <h1>Welcome to my portfolio</h1>
+
+    <section class="two-column" aria-labelledby="intro-heading">
+      <div>
+        <h2 id="intro-heading">Hi, I'm Ryan Kang.</h2>
+        <p>This portfolio introduces my background, interests,
+          and selected projects.</p>
+        <p>Explore the About page to learn more about me,
+          or visit Projects to see examples of my work.</p>
+        <a class="button" href="projects.html">Explore my projects</a>
+      </div>
+
+      <img src="images/home.svg" width="640" height="440"
+           alt="Diagram of Ryan Kang's portfolio website layout.">
+    </section>
+
+    <!-- Audio recorded by Ryan Kang.
+         Introduction script drafted with ChatGPT assistance. -->
+    <section class="media-section" aria-labelledby="audio-heading">
+      <h2 id="audio-heading">A quick introduction</h2>
+      <p>Listen to a short introduction to this portfolio.</p>
+
+      <audio controls preload="metadata" aria-labelledby="audio-heading">
+        <source src="media/introduction.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+        <a href="media/introduction.mp3">Download the introduction.</a>
+      </audio>
+
+      <details>
+        <summary>Read the introduction</summary>
+        <p>Hi, I'm Ryan Kang, a student at New York University.
+          Welcome to my portfolio. Here, you can learn about my
+          background and explore my web design work. Visit the
+          About page to learn more about me, and the Projects page
+          to see how I built this website.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Ryan Kang</p>
+      <div class="footer-links">
+        <a href="about.html#contact">Contact</a>
+        <a href="ASSET_CREDITS.txt">Credits</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

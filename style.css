@@ -1,0 +1,267 @@
+/* AI assistance: ChatGPT helped draft shared typography,
+   responsive layouts, link states, and keyboard focus styles.
+   Inter font license: fonts/OFL.txt. */
+
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/InterVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #1b263b;
+  background: #f4f6fa;
+}
+
+.container {
+  width: min(1080px, 90%);
+  margin: 0 auto;
+}
+
+h1,
+h2 {
+  font-family: inherit;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0 0 32px;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 1.8rem;
+}
+
+p {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+a:link {
+  color: #174ea6;
+}
+
+a:visited {
+  color: #65408b;
+}
+
+a:hover {
+  color: #103875;
+  text-decoration: underline;
+}
+
+a:active {
+  color: #9c3b20;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #a85400;
+  outline-offset: 5px;
+}
+
+.skip-link:link,
+.skip-link:visited {
+  position: fixed;
+  top: -100px;
+  left: 20px;
+  z-index: 10;
+  padding: 10px 16px;
+  color: white;
+  background: #14243b;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+.site-header {
+  padding: 22px 0;
+  background: white;
+  border-bottom: 1px solid #dce2ec;
+}
+
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+nav a:link,
+nav a:visited {
+  color: #1b263b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: #174ea6;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+nav a:active {
+  color: #9c3b20;
+}
+
+main.container {
+  flex: 1;
+  padding-top: 48px;
+  padding-bottom: 64px;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 40px;
+  padding: 36px;
+  background: white;
+  border: 1px solid #dce2ec;
+  border-radius: 16px;
+}
+
+.two-column section + section {
+  margin-top: 24px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 20px;
+  font: inherit;
+  font-weight: bold;
+  color: white;
+  background: #174ea6;
+  border: 0;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:link,
+.button:visited {
+  color: white;
+}
+
+.button:hover {
+  color: white;
+  background: #103875;
+  text-decoration: none;
+}
+
+.button:active {
+  background: #09264f;
+}
+
+.media-section {
+  margin-top: 32px;
+  padding: 32px;
+  background: white;
+  border: 1px solid #dce2ec;
+  border-radius: 16px;
+}
+
+audio {
+  display: block;
+  width: 100%;
+  margin: 16px 0;
+}
+
+.site-footer {
+  padding: 24px 0;
+  color: white;
+  background: #14243b;
+}
+
+.site-footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.site-footer a:link,
+.site-footer a:visited {
+  color: white;
+}
+
+.site-footer a:hover,
+.site-footer a:active {
+  color: #bed8ff;
+}
+
+@media (max-width: 700px) {
+  .site-header .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  main.container {
+    padding-top: 32px;
+    padding-bottom: 40px;
+  }
+
+  .two-column {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .media-section {
+    padding: 24px;
+  }
+
+  .site-footer .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

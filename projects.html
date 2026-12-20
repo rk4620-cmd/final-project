@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryan Kang | Projects</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- AI assistance: ChatGPT helped draft this page's HTML,
+       introductory text, and SVG illustration. -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="site-name">Ryan Kang</p>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container" tabindex="-1">
+    <h1>My projects</h1>
+
+    <section class="two-column" aria-labelledby="project-heading">
+      <div>
+        <h2 id="project-heading">Personal Portfolio Website</h2>
+        <p>A three-page website introducing my background,
+          learning process, and web design work.</p>
+        <p>This project began with a hand-drawn wireframe.
+          The pages share a stylesheet and navigation menu
+          to create a consistent experience.</p>
+
+        <button class="button" id="details-toggle" type="button"
+                aria-expanded="false" aria-controls="project-details">
+          Show project details
+        </button>
+
+        <div id="project-details" hidden>
+          <p>I used semantic HTML to organize the content and
+            CSS Grid to create a responsive layout. JavaScript
+            controls this expandable project description.</p>
+          <ul>
+            <li>Planning: a topic description and wireframe.</li>
+            <li>Structure: three connected HTML pages.</li>
+            <li>Design: two columns on desktop, one on mobile.</li>
+            <li>Interaction: a button that reveals more information.</li>
+          </ul>
+        </div>
+      </div>
+
+      <img src="images/projects.svg" width="640" height="440"
+           alt="Two content columns on a desktop screen and one column on a mobile screen.">
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Ryan Kang</p>
+      <div class="footer-links">
+        <a href="about.html#contact">Contact</a>
+        <a href="ASSET_CREDITS.txt">Credits</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

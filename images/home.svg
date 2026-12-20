@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+<!-- AI assistance: original SVG diagram drafted with ChatGPT for this portfolio. -->
+<title id="title">Personal portfolio overview</title><desc id="desc">A browser mockup with the Ryan Kang name, Home About Projects navigation, introductory text, and an RK initials graphic.</desc>
+<rect width="640" height="440" rx="24" fill="#eaf0f8"/>
+<g font-family="Arial, sans-serif" fill="#14243b">
+<rect x="40" y="58" width="560" height="326" rx="14" fill="white" stroke="#b6c5d9" stroke-width="2"/>
+<path d="M54 58 H586 Q600 58 600 72 V99 H40 V72 Q40 58 54 58" fill="#14243b"/>
+<circle cx="64" cy="79" r="5" fill="#8ba5c9"/><circle cx="83" cy="79" r="5" fill="#8ba5c9"/><circle cx="102" cy="79" r="5" fill="#8ba5c9"/>
+<text x="138" y="85" fill="white" font-size="15">Personal portfolio</text>
+<text x="65" y="143" font-size="22" font-weight="700">Ryan Kang</text>
+<text x="340" y="142" font-size="14" fill="#174ea6">Home</text><text x="419" y="142" font-size="14">About</text><text x="499" y="142" font-size="14">Projects</text>
+<path d="M40 165 H600" stroke="#dce2ec" stroke-width="2"/>
+<text x="67" y="215" font-size="26" font-weight="700">Welcome.</text>
+<text x="67" y="249" font-size="17" fill="#44546b">Ideas, learning, and work.</text>
+<path d="M67 273 H307 M67 286 H270" stroke="#bfccde" stroke-width="6" stroke-linecap="round"/>
+<rect x="67" y="310" width="140" height="35" rx="7" fill="#174ea6"/>
+<text x="137" y="333" text-anchor="middle" font-size="15" font-weight="700" fill="white">View projects</text>
+<rect x="360" y="188" width="211" height="158" rx="14" fill="#eaf0f8"/>
+<circle cx="465" cy="267" r="53" fill="#174ea6"/>
+<text x="465" y="281" text-anchor="middle" font-size="40" font-weight="700" fill="white">RK</text>
+</g>
+</svg>

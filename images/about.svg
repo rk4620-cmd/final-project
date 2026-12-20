@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+<!-- AI assistance: original SVG diagram drafted with ChatGPT for this portfolio. -->
+<title id="title">Web design learning toolkit</title><desc id="desc">HTML organizes content, CSS controls layout, and JavaScript adds interaction.</desc>
+<rect width="640" height="440" rx="24" fill="#eaf0f8"/>
+<g font-family="Arial, sans-serif" fill="#14243b">
+<text x="44" y="59" font-size="28" font-weight="700">Learning toolkit</text>
+<rect x="44" y="100" width="552" height="78" rx="14" fill="white"/>
+<rect x="64" y="118" width="102" height="42" rx="9" fill="#174ea6"/>
+<text x="115" y="145" text-anchor="middle" font-size="20" font-weight="700" fill="white">HTML</text>
+<text x="189" y="132" font-size="22" font-weight="700">Structure</text>
+<text x="189" y="158" font-size="16" fill="#44546b">Meaningful content and headings</text>
+<rect x="44" y="196" width="552" height="78" rx="14" fill="white"/>
+<rect x="64" y="214" width="102" height="42" rx="9" fill="#174ea6"/>
+<text x="115" y="241" text-anchor="middle" font-size="20" font-weight="700" fill="white">CSS</text>
+<text x="189" y="228" font-size="22" font-weight="700">Layout</text>
+<text x="189" y="254" font-size="16" fill="#44546b">Responsive spacing, color, and type</text>
+<rect x="44" y="292" width="552" height="78" rx="14" fill="white"/>
+<rect x="64" y="310" width="102" height="42" rx="9" fill="#174ea6"/>
+<text x="115" y="337" text-anchor="middle" font-size="20" font-weight="700" fill="white">JS</text>
+<text x="189" y="324" font-size="22" font-weight="700">Interaction</text>
+<text x="189" y="350" font-size="16" fill="#44546b">Events and changes to page content</text>
+<text x="44" y="407" font-size="17" fill="#44546b">Three parts of a web design toolkit.</text>
+</g>
+</svg>
